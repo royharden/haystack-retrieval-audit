@@ -1,0 +1,14 @@
+[
+  {"query_id":"restore","query":"restore snapshots checksums","expected_ids":["OPS-01"]},
+  {"query_id":"retention","query":"archive retention","expected_ids":["OPS-02"]},
+  {"query_id":"escalation","query":"amber pager commander","expected_ids":["OPS-03"]},
+  {"query_id":"rollback","query":"rollback error budget","expected_ids":["OPS-04"]},
+  {"query_id":"approval","query":"sponsor approval","expected_ids":["OPS-05"]},
+  {"query_id":"rotation","query":"rotate tokens","expected_ids":["OPS-06"]},
+  {"query_id":"drain","query":"drain worker queue","expected_ids":["OPS-07"]},
+  {"query_id":"capacity","query":"disk capacity","expected_ids":["OPS-08"]},
+  {"query_id":"filtered","query":"restore","category":"backup","expected_ids":["OPS-01"]},
+  {"query_id":"excluded","query":"rollback","category":"backup","expected_ids":[]},
+  {"query_id":"unknown","query":"quasar zeppelin","expected_ids":[]},
+  {"query_id":"empty","query":"","expected_ids":[]}
+]

@@ -1,0 +1,10 @@
+[
+  {"source_id":"OPS-01","category":"backup","content":"Backup snapshots run nightly. Restore snapshots in the recovery sandbox and verify checksums before promotion."},
+  {"source_id":"OPS-02","category":"backup","content":"Archive retention is thirty days. Expired archives are removed after the monthly retention review."},
+  {"source_id":"OPS-03","category":"incident","content":"Incident escalation uses the amber pager. The incident commander records a timeline and assigns a responder."},
+  {"source_id":"OPS-04","category":"incident","content":"Rollback releases when the error budget alarm fires. Restore the previous release and annotate the incident timeline."},
+  {"source_id":"OPS-05","category":"access","content":"Access requests need sponsor approval. Revoke temporary access at the end of the approved maintenance window."},
+  {"source_id":"OPS-06","category":"access","content":"Rotate service tokens after the quarterly audit. Verify replacement tokens before revoking the old tokens."},
+  {"source_id":"OPS-07","category":"maintenance","content":"Drain the worker queue before maintenance. Resume workers only after the queue integrity checklist passes."},
+  {"source_id":"OPS-08","category":"maintenance","content":"Disk capacity alerts trigger at eighty percent. Clear disposable caches and record the remaining capacity."}
+]
